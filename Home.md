@@ -17,7 +17,7 @@ module load tmux jupyter git
 # Leave terminal 2 open(!) and return to terminal 1.
 tmux
 jupyter lab --no-browser --port $PORT1
-# Copy the displayed URL e.g.: https://localhost:12345
+# Copy the displayed URL e.g.: http://localhost:12345
 # ...and open in a web browser on your local machine.
 # You may have to set and enter a Jupyter password somehow...?
 # To be continued.
