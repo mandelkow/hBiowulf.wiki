@@ -2,7 +2,7 @@
 
 ## Ways to interact with Biowulf
 1. ssh
-2. Jupyter server
+2. Jupyter server https://hpc.nih.gov/apps/jupyter.html
 3. VSCode
 4. NoMachine
 5. TurboVNC https://hpc.nih.gov/docs/svis.html
