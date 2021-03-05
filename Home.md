@@ -7,7 +7,7 @@
 4. Jupyter server
 
 ## Workflow using `ssh` and `jupyter-lab`
-```
+```bash
 ssh -Y biowulf
 screen -S Bw1
 sinteractive -TT -t 36:00:00 -c 14 --mem=64g --gres=gpu:k80:1
@@ -19,6 +19,6 @@ tmux
 jupyter lab --no-browser --port $PORT1
 # Copy the displayed URL e.g.: http://localhost:12345
 # ...and open in a web browser on your local machine.
-# You may have to set and enter a Jupyter password somehow...?
+# You can set and enter a locally stored, permanent Jupyter password...
 # To be continued.
 ```
